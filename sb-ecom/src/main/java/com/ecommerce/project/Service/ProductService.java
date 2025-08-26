@@ -1,0 +1,17 @@
+package com.ecommerce.project.Service;
+
+import com.ecommerce.project.Model.Product;
+import com.ecommerce.project.payload.ProductDTO;
+import com.ecommerce.project.payload.ProductResponse;
+
+public interface ProductService {
+
+
+    ProductDTO addProduct(Long categoryId, Product product);
+
+    ProductResponse getAllProducts();
+
+    ProductResponse findProductByCategoryId(Long categoryId);
+
+    ProductResponse searchProductByKeyword(String keyword);
+}
